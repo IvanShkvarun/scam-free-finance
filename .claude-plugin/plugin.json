@@ -1,0 +1,13 @@
+{
+  "name": "scam-free-finance",
+  "version": "0.1.3",
+  "description": "Free fraud checks for companies and their customers, from the Trusterity team. First check: Breach, What Next? explains what a data breach means, which scam messages will follow, and what to do.",
+  "author": {
+    "name": "Trusterity",
+    "url": "https://trusterity.io"
+  },
+  "homepage": "https://github.com/IvanShkvarun/scam-free-finance",
+  "repository": "https://github.com/IvanShkvarun/scam-free-finance",
+  "license": "Apache-2.0",
+  "keywords": ["data-breach", "phishing", "fraud-prevention", "scam-prevention", "incident-response"]
+}
