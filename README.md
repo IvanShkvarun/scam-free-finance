@@ -2,7 +2,7 @@
 
 **Free fraud checks for companies and their customers, from the [Trusterity](https://trusterity.io/?utm_source=github&utm_medium=readme&utm_campaign=scamfreefinance) team.**
 
-Open-source Agent Skills: plain-text instructions that teach an AI agent, such as Claude, how to run a fraud check for you. No sign-up, nothing to set up on your computer, nothing calls Trusterity's servers.
+Free, open-source guides that help Claude check fraud for you. No sign-up, and nothing calls Trusterity's servers.
 
 ## The checks
 
@@ -10,7 +10,7 @@ Open-source Agent Skills: plain-text instructions that teach an AI agent, such a
 |---|---|---|---|
 | 1 | **[Breach, What Next?](skills/breach-what-next/SKILL.md)** | Explains what a data breach means for you or your company: what was taken according to the company and named sources, which scam messages will probably follow, whether a breach notification email is itself genuine, and what to do now | *"I got an email that my Eurostar data leaked. What now?"*, *"Our hotel software supplier was breached. What should we tell guests?"*, *"Datalek bij Ziggo, wat moet ik doen?"* |
 | 2 | **[Invoice Fraud Check](skills/invoice-fraud-check/SKILL.md)** | Checks an invoice, a "we changed our bank details" email or an urgent payment request from a boss before anyone pays: red flags with the exact detail that triggered each, a clear verdict (Stop, Verify first, No red flags found), the call-back steps, and what to do in the first hours if the money was already sent | *"Our supplier says they changed banks and wants payment today. OK?"*, *"My CEO texted me to make an urgent transfer, he can't talk."*, *"Is dit een nepfactuur?"* |
-| 3 | **[Staff Scam Quiz](skills/staff-scam-quiz/SKILL.md)** | A short quiz for finance, payroll and HR, assistants, customer service or everyone: realistic situations (a supplier's bank change, the CEO's urgent WhatsApp, a cloned voice, a gift-card request, a fake IT call), one at a time, with a short explanation after each answer and a score with three habits to keep. Can also write the quiz out for a manager to run in a team meeting | *"Quiz me on scams"*, *"Test my finance team, 5 questions"*, *"Maak een quiz voor mijn HR-team om uit te delen"* |
+| 3 | **[Staff Scam Quiz](skills/staff-scam-quiz/SKILL.md)** | A short quiz for finance, payroll and HR, assistants, customer service or everyone: realistic situations (a supplier's bank change, the CEO's urgent WhatsApp, a cloned voice, a gift-card request, a fake IT call), one at a time, with a short explanation after each answer and a score with three habits to keep. Can also write the quiz out for a manager to use in a team meeting | *"Quiz me on scams"*, *"Test my finance team, 5 questions"*, *"Maak een quiz voor mijn HR-team om uit te delen"* |
 
 ## Why breaches matter after the news
 
