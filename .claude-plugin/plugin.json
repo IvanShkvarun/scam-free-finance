@@ -1,7 +1,7 @@
 {
   "name": "scam-free-finance",
-  "version": "0.1.3",
-  "description": "Free fraud checks for companies and their customers, from the Trusterity team. First check: Breach, What Next? explains what a data breach means, which scam messages will follow, and what to do.",
+  "version": "0.2.0",
+  "description": "Free fraud checks for companies and their customers, from the Trusterity team. Breach, What Next? explains what a data breach means and which scam messages will follow. Invoice Fraud Check checks an invoice, a bank-detail change or an urgent payment request before anyone pays.",
   "author": {
     "name": "Trusterity",
     "url": "https://trusterity.io"
@@ -14,7 +14,9 @@
     "phishing",
     "fraud-prevention",
     "scam-prevention",
-    "incident-response"
+    "incident-response",
+    "invoice-fraud",
+    "bec"
   ],
   "displayName": "Scam-Free Finance",
   "documentationUrl": "https://github.com/IvanShkvarun/scam-free-finance#readme",
