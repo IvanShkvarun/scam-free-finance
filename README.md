@@ -16,10 +16,6 @@ Free, open-source guides that help Claude check fraud for you. No sign-up, and n
 
 Most damage from a data breach comes later, from scam messages that use the real stolen data: a real name, booking reference, order number or card type, so the message looks genuine. Knowing which messages to expect, and what the company will never ask for, stops most of them.
 
-## Where to get it
-
-In Claude: search for it in the Claude plugin directory.
-
 ## What it fetches and sends
 
 - **Web search and news pages**, to find the company's own statement and independent reports about the breach. Only the company name and search terms are sent.
