@@ -1,6 +1,6 @@
 {
   "name": "scam-free-finance",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Free fraud checks for companies and their customers, from the Trusterity team. Breach, What Next? explains what a data breach means and which scam messages will follow. Invoice Fraud Check checks an invoice, a bank-detail change or an urgent payment request before anyone pays. Staff Scam Quiz trains teams to spot payment and impersonation scams.",
   "author": {
     "name": "Trusterity",
