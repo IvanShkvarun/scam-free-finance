@@ -9,5 +9,16 @@
   "homepage": "https://github.com/IvanShkvarun/scam-free-finance",
   "repository": "https://github.com/IvanShkvarun/scam-free-finance",
   "license": "Apache-2.0",
-  "keywords": ["data-breach", "phishing", "fraud-prevention", "scam-prevention", "incident-response"]
+  "keywords": [
+    "data-breach",
+    "phishing",
+    "fraud-prevention",
+    "scam-prevention",
+    "incident-response"
+  ],
+  "displayName": "Scam-Free Finance",
+  "documentationUrl": "https://github.com/IvanShkvarun/scam-free-finance#readme",
+  "supportUrl": "https://github.com/IvanShkvarun/scam-free-finance/issues",
+  "privacyPolicyUrl": "https://trusterity.io/privacy-policy",
+  "termsOfServiceUrl": "https://trusterity.io/terms-of-service"
 }
