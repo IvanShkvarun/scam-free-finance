@@ -10,7 +10,7 @@
       "name": "scam-free-finance",
       "source": "./",
       "description": "Free fraud checks for companies and their customers: what a data breach means, whether an invoice or bank-detail change is real, and a scam quiz for staff.",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "category": "security",
       "tags": [
         "data-breach",
