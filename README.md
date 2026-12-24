@@ -2,7 +2,7 @@
 
 **Free fraud checks for companies and their customers, from the [Trusterity](https://trusterity.io/?utm_source=github&utm_medium=readme&utm_campaign=scamfreefinance) team.**
 
-Open-source [Agent Skills](https://docs.claude.com/en/docs/claude-code/skills): plain-text instructions that teach an AI agent, such as Claude, how to run a fraud check for you. No sign-up, nothing to install on your computer, nothing calls Trusterity's servers.
+Open-source Agent Skills: plain-text instructions that teach an AI agent, such as Claude, how to run a fraud check for you. No sign-up, nothing to set up on your computer, nothing calls Trusterity's servers.
 
 ## The checks
 
@@ -16,18 +16,9 @@ Open-source [Agent Skills](https://docs.claude.com/en/docs/claude-code/skills): 
 
 Most damage from a data breach comes later, from scam messages that use the real stolen data: a real name, booking reference, order number or card type, so the message looks genuine. Knowing which messages to expect, and what the company will never ask for, stops most of them.
 
-## Install
+## Where to get it
 
-**Claude Code**:
-
-```
-/plugin marketplace add IvanShkvarun/scam-free-finance
-/plugin install scam-free-finance@trusterity-finance
-```
-
-**Claude apps**: once listed, install it from the Claude plugin directory.
-
-**Other agents** that read the open Agent Skills format: copy the folders in `skills/` to wherever your agent loads skills from.
+In Claude: search for it in the Claude plugin directory.
 
 ## What it fetches and sends
 
