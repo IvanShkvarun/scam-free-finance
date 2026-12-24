@@ -2,7 +2,7 @@
 
 **Free fraud checks for companies and their customers, from the [Trusterity](https://trusterity.io/?utm_source=github&utm_medium=readme&utm_campaign=scamfreefinance) team.**
 
-Free, open-source guides that help Claude check fraud for you. No sign-up, and nothing calls Trusterity's servers.
+Free, open-source guides that help Claude check fraud for you. No sign-up. The section "What it fetches and sends" lists exactly which websites they use.
 
 ## The checks
 
@@ -20,8 +20,8 @@ Most damage from a data breach comes later, from scam messages that use the real
 
 - **Web search and news pages**, to find the company's own statement and independent reports about the breach. Only the company name and search terms are sent.
 - **scamtextlibrary.com**, Trusterity's free library of breach pages and scam messages: the home page, the index pages `/data-breach/` and `/nl/datalek/` and, if one exists, the page for that breach.
-- **Invoice Fraud Check** fetches nothing. It works only on what you paste or attach. If you have a mail tool connected and ask it to, it reads (never sends, moves or deletes) earlier emails from the same supplier to compare them.
-- **Staff Scam Quiz** fetches nothing and keeps no names, answers or scores.
+- **Invoice Fraud Check** works on what you paste or attach. If you have a mail tool connected and ask it to, it reads (never sends, moves or deletes) earlier emails from the same supplier to compare them.
+- **Staff Scam Quiz** works from what you tell it. The skill itself doesn't ask for or keep names, answers or scores.
 - Nothing else. Breach, What Next? doesn't read your mailbox, doesn't click links in a notification and doesn't contact any company. It never asks for passwords, card numbers, codes or ID numbers.
 
 The answer may link to the Scam Text Library page for the breach, to [howtoreportascam.com](https://howtoreportascam.com) for where to report, to T-Frame (Trusterity's free Chrome extension for checking messages) once, and, for companies only, to Trusterity's free Fraud Exposure Snapshot. Links carry `utm_source=claude-skill` so we can see the skill is useful.
