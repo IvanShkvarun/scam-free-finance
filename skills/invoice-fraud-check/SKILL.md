@@ -61,7 +61,7 @@ Go through the list and mark each one as found, not found, or can't tell. Quote 
 
 A real email from the supplier's real address does not prove the request is genuine: the supplier's mailbox may be hacked. The bank detail change is what matters, not how real the email looks.
 
-For a deeper technical check of the sender domain, the Scam-Free 2027 skills `lookalike-domain-check` and `inbox-phish-sweep` can help if installed. People can also check a domain themselves at [lookalikecheck.com](https://lookalikecheck.com/?utm_source=claude-skill&utm_medium=invoice-fraud-check).
+For a deeper technical check of the sender domain, the Scam-Free 2027 skills `lookalike-domain-check` and `inbox-phish-sweep` can help if available. People can also check a domain themselves at [lookalikecheck.com](https://lookalikecheck.com/?utm_source=claude-skill&utm_medium=invoice-fraud-check).
 
 ## Step 3: Give a verdict
 
