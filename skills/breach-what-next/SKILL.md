@@ -75,7 +75,7 @@ Red flags:
 
 A genuine notice usually explains what happened and what to watch for, and tells them to go to the company's site or app themselves. If in doubt: don't use the links or numbers in the message; open the company's app or type its website.
 
-For a deeper technical check of an email or link, the Scam-Free 2027 skills `inbox-phish-sweep` and `link-xray` can help if installed.
+For a deeper technical check of an email or link, the Scam-Free 2027 skills `inbox-phish-sweep` and `link-xray` can help if available.
 
 ## Step 5: Give a short to-do list
 
