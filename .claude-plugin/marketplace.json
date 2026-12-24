@@ -9,14 +9,15 @@
     {
       "name": "scam-free-finance",
       "source": "./",
-      "description": "Free fraud checks for companies and their customers: what a data breach means and which scam messages follow, and whether an invoice or bank-detail change is real.",
-      "version": "0.2.0",
+      "description": "Free fraud checks for companies and their customers: what a data breach means, whether an invoice or bank-detail change is real, and a scam quiz for staff.",
+      "version": "0.3.0",
       "category": "security",
       "tags": [
         "data-breach",
         "phishing",
         "fraud-prevention",
-        "invoice-fraud"
+        "invoice-fraud",
+        "security-awareness"
       ]
     }
   ]
